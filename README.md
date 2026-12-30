@@ -123,7 +123,7 @@
   <img src="docs/images/demo.gif" alt="Демонстрация работы Стартомат" width="94%" />
 </p>
 <p align="center">
-  <sub>Видео в полном разрешении (22 сек): <a href="docs/demo/startomat-demo.mp4"><b>docs/demo/startomat-demo.mp4</b></a></sub>
+  <sub>Полный GIF в исходном разрешении (1180×750, 22 сек): <a href="docs/demo/startomat-demo.gif"><b>docs/demo/startomat-demo.gif</b></a></sub>
 </p>
 </details>
 
@@ -238,8 +238,6 @@
 - **Система:** Windows 10 или Windows 11
 - **1С:Предприятие:** установленная платформа 1С 8.x (для запуска баз и сверки конфигураций)
 - **Место на диске:** ~15 МБ
-- **Экран:** от 1280 × 720
-- **Установка и права администратора:** не требуются
 
 ---
 
